@@ -2,7 +2,7 @@
 <div align="center">
 
 <img
-  src="./assets/banner/doctor-doom.jpg"
+  src="./assets/banner/doctor-doom-banner.png"
   alt="Alessandro Marinucci-Master-Developer"
   width="100%"
 />
