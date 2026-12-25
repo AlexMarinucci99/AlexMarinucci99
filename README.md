@@ -1,17 +1,11 @@
 
 <div align="center">
 
-<picture>
-  <source
-    media="(prefers-reduced-motion: reduce)"
-    srcset="./assets/banner/alex-banner-static.png"
-  />
-  <img
-    src="./assets/banner/alex-banner-final.gif"
-    alt="Alessandro Marinucci — Full-Stack Developer"
-    width="100%"
-  />
-</picture>
+<img
+  src="./assets/banner/doctor-doom.jpg"
+  alt="Alessandro Marinucci-Master-Developer"
+  width="100%"
+/>
 
 <p>
   Computer Science student at the <strong>University of L'Aquila</strong>, focused on web and mobile application development.<br>
