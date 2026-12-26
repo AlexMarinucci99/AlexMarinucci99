@@ -19,44 +19,56 @@
 
 ---
 
-## Tech Stack
-
-| Area | Technologies |
-| --- | --- |
-| **Languages** | Java · Kotlin · Dart · PHP · JavaScript · SQL · JavaFX |
-| **Mobile & Web** | Flutter · Jetpack Compose · HTML · CSS |
-| **Data & Services** | Firebase · MySQL · GTFS |
-| **Tools** | Git · GitHub Actions |
-
----
-
 ## Featured Project
 
-### [JiVaio](https://github.com/AlexMarinucci99/JiVaio)
+### JiVaio Web | Public Transport for L'Aquila
 
 <div align="center">
-  <a href="https://github.com/AlexMarinucci99/JiVaio">
+  <a href="https://jivaio.pages.dev/">
     <img src="https://raw.githubusercontent.com/AlexMarinucci99/JiVaio/main/assets/brandlogoname/jivaio_logo_name.png" alt="JiVaio project logo" width="280" />
   </a>
 </div>
 
-**A mobile application for navigating public transport in L'Aquila.**
+**A public web application designed to make urban public transport in L'Aquila easier to use.**
 
-Built with Flutter, JiVaio brings together interactive maps, geolocation, Firebase authentication, and GTFS-derived transit data to make local transport information easier to access.
+JiVaio Web brings route planning, timetables, stop search, departure boards and interactive maps into one place. It builds on the original JiVaio mobile project and focuses on making transport information accessible directly from a browser, including on mobile devices.
 
-**Stack:** Flutter · Dart · Firebase · MVVM · GitHub Actions
+- **Passenger experience:** search for routes, stops and destinations, explore timetables and consult service notices.
+- **Engineering:** Flutter, Dart, transit data processing, responsive interfaces, automated testing and CI/CD.
+- **Performance:** mobile-first optimization and a lightweight mode for less powerful devices.
 
-[View repository](https://github.com/AlexMarinucci99/JiVaio) · [CI workflow](https://github.com/AlexMarinucci99/JiVaio/actions/workflows/flutter-ci.yml)
+**[Explore JiVaio Web →](https://jivaio.pages.dev/)**
+
+[Original mobile project](https://github.com/AlexMarinucci99/JiVaio) · [Mobile CI workflow](https://github.com/AlexMarinucci99/JiVaio/actions/workflows/flutter-ci.yml)
+
+*The web application's source repository is private; the deployed application is publicly accessible.*
 
 ---
 
 ## Selected Projects
 
-- **[MeteoRadar](https://github.com/AlexMarinucci99/AppMeteoRadar)** — Native Android weather application developed with Kotlin and Jetpack Compose, featuring Google Maps integration.
-- **[MasterRent](https://github.com/AlexMarinucci99/MasterRent)** — Web platform for university housing management, built with PHP and MySQL.
-- **[SafeDriveMonitor](https://github.com/AlexMarinucci99/SafeDriveMonitor)** — JavaFX desktop application for driving safety assessments and management.
+| Project | Description | Stack |
+| --- | --- | --- |
+| [**MeteoRadar**](https://github.com/AlexMarinucci99/AppMeteoRadar) | Native Android weather application with interactive radar and map integration. | Kotlin · Jetpack Compose · Google Maps |
+| [**CatGame**](https://github.com/AlexMarinucci99/CatGame) | Cross-platform 2D arcade game with combat, animations and boss encounters. | Java · JavaFX |
+| [**MasterRent**](https://github.com/AlexMarinucci99/MasterRent) | University housing management platform, with MVC-oriented refactoring. | PHP · MySQL |
+| [**MasterEat**](https://github.com/AlexMarinucci99/MasterEat) | Full-stack restaurant management web application. | Java · Jersey · FreeMarker · Tomcat |
+| [**MasterDump**](https://github.com/AlexMarinucci99/MasterDump) | Structured procurement requests, approval workflows and user roles. | PHP · MySQL |
+| [**SafeDriveMonitor**](https://github.com/AlexMarinucci99/SafeDriveMonitor) | Desktop application for managing driving safety assessments. | Java · JavaFX |
 
 *Additional projects are not publicly available due to confidentiality, privacy, or intellectual property requirements.*
+
+---
+
+## Tech Stack
+
+| Area | Technologies |
+| --- | --- |
+| **Languages** | Java · Kotlin · Dart · PHP · JavaScript · SQL |
+| **Web & Mobile** | Flutter · Jetpack Compose · HTML · CSS |
+| **Desktop** | JavaFX |
+| **Data & Services** | Firebase · MySQL · GTFS |
+| **Development & CI/CD** | Git · GitHub Actions · Cloudflare Pages · GitHub Pages |
 
 ---
 
